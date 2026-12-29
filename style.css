@@ -1,0 +1,182 @@
+:root {
+  --page-bg: #f4f6fb;
+  --surface: #ffffff;
+  --text: #20283a;
+  --muted: #697386;
+  --border: #e4e8f0;
+  --accent: #5267d8;
+  --high-bg: #ffe4e4;
+  --high-text: #c33c3c;
+  --medium-bg: #fff0cf;
+  --medium-text: #9a6900;
+  --low-bg: #dcf5e8;
+  --low-text: #23784b;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 32px;
+  background: var(--page-bg);
+  color: var(--text);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.app-header {
+  max-width: 1200px;
+  margin: 0 auto 30px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+h1 {
+  margin: 0 0 7px;
+  font-size: 30px;
+}
+
+.app-header p {
+  margin: 0;
+  color: var(--muted);
+}
+
+.add-task-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+input,
+select,
+button {
+  min-height: 42px;
+  padding: 0 13px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--surface);
+  font: inherit;
+}
+
+input {
+  min-width: 190px;
+}
+
+button {
+  border-color: var(--accent);
+  background: var(--accent);
+  color: white;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.board {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+  align-items: start;
+}
+
+.column {
+  min-height: 420px;
+  padding: 18px;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  background: #edf0f7;
+}
+
+.column-heading {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin-bottom: 17px;
+}
+
+.column-heading h2 {
+  margin: 0;
+  font-size: 18px;
+}
+
+.task-count {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.task-card {
+  margin-bottom: 13px;
+  padding: 17px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--surface);
+  box-shadow: 0 2px 7px rgb(30 45 80 / 5%);
+}
+
+.task-title {
+  margin: 0 0 13px;
+  font-size: 16px;
+  line-height: 1.4;
+}
+
+.priority {
+  display: inline-block;
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.priority-high {
+  background: var(--high-bg);
+  color: var(--high-text);
+}
+
+.priority-medium {
+  background: var(--medium-bg);
+  color: var(--medium-text);
+}
+
+.priority-low {
+  background: var(--low-bg);
+  color: var(--low-text);
+}
+
+.due-date {
+  margin: 13px 0 0;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+/* Optional stretch goal: stack columns on small screens. */
+@media (max-width: 700px) {
+  body {
+    padding: 20px 14px;
+  }
+
+  .app-header {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .add-task-form {
+    flex-direction: column;
+  }
+
+  input,
+  select,
+  button {
+    width: 100%;
+  }
+
+  .board {
+    grid-template-columns: 1fr;
+  }
+
+  .column {
+    min-height: 180px;
+  }
+}

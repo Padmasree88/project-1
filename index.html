@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TaskFlow | Kanban Board</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="app-header">
+    <div>
+      <h1>TaskFlow</h1>
+      <p>Organize your work, one task at a time.</p>
+    </div>
+
+    <form class="add-task-form">
+      <input type="text" placeholder="Enter a task title" aria-label="Task title">
+      <select aria-label="Task priority">
+        <option value="low">Low priority</option>
+        <option value="medium">Medium priority</option>
+        <option value="high">High priority</option>
+      </select>
+      <button type="button">+ Add task</button>
+    </form>
+  </header>
+
+  <main class="board">
+    <section class="column">
+      <div class="column-heading">
+        <h2>To Do</h2>
+        <span class="task-count">(3)</span>
+      </div>
+
+      <article class="task-card">
+        <h3 class="task-title">Plan the project structure</h3>
+        <span class="priority priority-high">High</span>
+        <p class="due-date">Due: 28 Dec 2026</p>
+      </article>
+
+      <article class="task-card">
+        <h3 class="task-title">Create the HTML page</h3>
+        <span class="priority priority-medium">Medium</span>
+        <p class="due-date">Due: 29 Dec 2026</p>
+      </article>
+
+      <article class="task-card">
+        <h3 class="task-title">Choose the colour palette</h3>
+        <span class="priority priority-low">Low</span>
+        <p class="due-date">Due: 30 Dec 2026</p>
+      </article>
+    </section>
+
+    <section class="column">
+      <div class="column-heading">
+        <h2>In Progress</h2>
+        <span class="task-count">(2)</span>
+      </div>
+
+      <article class="task-card">
+        <h3 class="task-title">Build the board layout</h3>
+        <span class="priority priority-high">High</span>
+        <p class="due-date">Due: 27 Dec 2026</p>
+      </article>
+
+      <article class="task-card">
+        <h3 class="task-title">Style reusable task cards</h3>
+        <span class="priority priority-medium">Medium</span>
+        <p class="due-date">Due: 31 Dec 2026</p>
+      </article>
+    </section>
+
+    <section class="column">
+      <div class="column-heading">
+        <h2>Done</h2>
+        <span class="task-count">(1)</span>
+      </div>
+
+      <article class="task-card">
+        <h3 class="task-title">Set up the project folder</h3>
+        <span class="priority priority-low">Low</span>
+        <p class="due-date">Due: 25 Dec 2026</p>
+      </article>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
